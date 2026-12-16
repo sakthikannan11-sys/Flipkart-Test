@@ -113,6 +113,7 @@ async function markAddToCart(page: Page) {
   });
 }
 
+
 async function dismissOverlays(page: Page) {
   const closeButtons = [
     page.getByRole('button', { name: /close/i }),
